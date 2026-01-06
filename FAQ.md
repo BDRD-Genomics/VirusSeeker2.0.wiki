@@ -24,9 +24,7 @@ Test data were selected to exemplify use of both pipelines for two use cases as 
 The primary outputs include assembled contigs and meganized .daa files for taxonomic classification
 
 ### What sorts of data has VirusSeeker2.0 been used for?
-VirusSeeker2.0 is useful for varying complexities, ranging from pure viral or bacterial isolates through clinical samples such as nasal swab or serum, as well as complex environmental samples such as homogenized insect. Below are several published examples which utilized VirusSeeker2.0 as part of the analysis pipeline.
--	Pure Isolates:  https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1401259/full
--	Clinical swabs: https://pmc.ncbi.nlm.nih.gov/articles/PMC11559571/
+VirusSeeker2.0 is useful for varying complexities, ranging from pure viral or bacterial isolates through clinical samples such as nasal swab or serum, as well as complex environmental samples such as homogenized insect. Below is one published example where VirusSeeker2.0 was used as part of the analysis pipeline.
 -	Environmental specimens: https://www.sciencedirect.com/science/article/pii/S0042682224000138
 
 ## Misc.
