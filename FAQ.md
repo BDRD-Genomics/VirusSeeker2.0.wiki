@@ -6,7 +6,7 @@
 VirusSeeker2.0 has been installed and tested on Linux systems only
 
 ### What software must be installed prior to installation?
-To run VirusSeeker2.0 , you will need SLURM and mamba pre-installed on your system. Additionally, MEGAN is needed to visualize the .daa outputs.
+To run VirusSeeker2.0 , you will need SLURM and mamba pre-installed on your system.
 
 ## Data Types
 
