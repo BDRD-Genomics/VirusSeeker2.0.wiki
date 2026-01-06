@@ -21,7 +21,13 @@ Test data were selected to exemplify use of both pipelines for two use cases as 
 ## Analysis
 
 ### What outputs are provided?
-The primary outputs include assembled contigs and meganized .daa files for taxonomic classification
+- VirusSeeker general outputs are in the [job name].AssignmentReport and [job name].AssignmentSummary files
+	- The report file contains general processing statistics, counts of sequences across all taxonomic categories, and the viral sequences (along with specific viral classification) in FASTA format
+	- The summary file contains all of the above except for the FASTA format sequences
+	- It should be noted that non-viral count (Bacteria, Fungi, etc.) should not be considered as representative of raw sample contents, as these counts are only taken after the viral db filtering steps
+- The Supplemental Outputs folder contains more accurate counts for reads and contigs
+	- VirusSeeker originally counted reads (stitched or unstitched) and contigs as "1" sequence
+	- The Supplemental Counts take into account stitching (counting stitched reads as 2) and assembly (counting the reads that were used to assemble the contigs)
 
 ### What sorts of data has VirusSeeker2.0 been used for?
 VirusSeeker2.0 is useful for varying complexities, ranging from pure viral or bacterial isolates through clinical samples such as nasal swab or serum, as well as complex environmental samples such as homogenized insect. Below is one published example where VirusSeeker2.0 was used as part of the analysis pipeline.
