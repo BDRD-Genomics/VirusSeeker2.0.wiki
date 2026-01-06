@@ -33,7 +33,7 @@ Test data were selected to exemplify use of both pipelines for two use cases as 
 VirusSeeker2.0 is useful for varying complexities, ranging from pure viral or bacterial isolates through clinical samples such as nasal swab or serum, as well as complex environmental samples such as homogenized insect. Below is one published example where VirusSeeker2.0 was used as part of the analysis pipeline.
 -	Environmental specimens: https://www.sciencedirect.com/science/article/pii/S0042682224000138
 
-## Misc.
+## Contact Us
 
 ### Who can I contact for assistance?
 For technical support, please contact BDRD Reachback Support at usn.detrick.nmrc.mbx.genomics-reach-back@health.mil
