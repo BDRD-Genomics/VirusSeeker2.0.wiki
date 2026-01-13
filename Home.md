@@ -6,3 +6,10 @@
 </p>
 
  
+## VirusSeeker 2.0 Updates
+
+VirusSeeker 2.0 provides a number of updates relative to VirusSeeker 1.0. Most significantly, many steps have been updated to utilize modern software. This includes assembly tools that can provide more sophisticated assembly algorithms, and BLAST steps utilizing tools that increase alignments speeds. VirusSeeker 2.0 has also been updated to allow users to utilize short reads, long reads, or both (hybrid), while VirusSeeker 1.0 only accommodated short read datasets. Finally, VirusSeeker 2.0 also provides additional supplemental outputs, providing more accurate counts for taxonomic classifications. A full overview of updates can be seen in the image below.
+
+<p align="center">
+  <img src="https://github.com/BDRD-Genomics/VirusSeeker2.0/raw/main/VS_comparison.png" alt=VS_compare image"/>
+</p>
